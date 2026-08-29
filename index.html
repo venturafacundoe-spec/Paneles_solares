@@ -1,0 +1,32 @@
+                    }
+                });
+            });
+        }
+        function initDirectQuoteForm() {
+            const form = document.getElementById('directQuoteForm');
+            if (!form) return;
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const name = document.getElementById('formName')?.value || '';
+                const phone = document.getElementById('formPhone')?.value || '';
+                const email = document.getElementById('formEmail')?.value || '';
+                const location = document.getElementById('formLocation')?.value || '';
+                const sector = document.getElementById('formSector')?.value || 'Residencial';
+                const message = document.getElementById('formMessage')?.value || '';
+                const whatsAppText = encodeURIComponent(
+                    `¡Hola! Quiero solicitar un estudio técnico:\n` +
+                    `- Nombre: ${name}\n` +
+                    `- Teléfono: ${phone}\n` +
+                    `- Email: ${email}\n` +
+                    `- Localidad: ${location}\n` +
+                    `- Sector: ${sector}\n` +
+                    `- Consulta: ${message}`
+                );
+                alert(`¡Gracias ${name}! Tu solicitud ha sido registrada con éxito. Redirigiendo a WhatsApp con el asesor técnico...`);
+                window.open(`https://wa.me/5491100000000?text=${whatsAppText}`, '_blank');
+                form.reset();
+            });
+        }
+    </script>
+</body>
+</html>
