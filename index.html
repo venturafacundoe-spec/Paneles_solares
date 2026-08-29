@@ -167,22 +167,8 @@
 <body class="bg-background text-on-surface font-body antialiased overflow-x-hidden selection:bg-primary selection:text-white">
 
     <!-- Top Announcement Bar -->
-    <div class="bg-gradient-to-r from-surface-dark via-[#1e1a17] to-surface-dark text-white text-[11px] md:text-xs py-2 px-4 border-b border-white/10 text-center font-medium">
-        <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 md:gap-4 flex-wrap">
-            <span class="inline-flex items-center gap-1 text-primary font-bold">
-                <span class="material-symbols-outlined text-sm">bolt</span> Ley 27.424 de Generación Distribuida
-            </span>
-            <span class="hidden sm:inline text-gray-500">•</span>
-            <span class="text-gray-300">Inyectá tus excedentes a la red y obtené créditos en tu factura</span>
-            <span class="hidden sm:inline text-gray-500">•</span>
-            <a href="#calculadora" class="text-primary font-bold hover:underline flex items-center gap-0.5">
-                Simular Ahorro <span class="material-symbols-outlined text-[13px]">arrow_forward</span>
-            </a>
-        </div>
-    </div>
-
     <!-- Header / Navbar -->
-    <header class="sticky top-0 left-0 w-full z-50 transition-all duration-300 bg-surface-dark/90 backdrop-blur-md border-b border-white/10" id="main-header">
+    <header class="sticky top-0 left-0 w-full z-50 transition-all duration-300 bg-surface-dark/95 backdrop-blur-md border-b border-white/10" id="main-header">
         <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
             <!-- Generic Logo & Brand for Showcase -->
             <a class="flex items-center gap-3 z-10 hover:opacity-90 transition-opacity" href="#">
@@ -198,10 +184,10 @@
             </a>
 
             <!-- Desktop Nav Links -->
-            <nav class="hidden lg:flex items-center gap-7 z-10">
+            <nav class="hidden lg:flex items-center gap-8 z-10">
                 <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#soluciones">Soluciones</a>
-                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#sistemas">Tipos de Sistemas</a>
-                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#proyectos">Casos de Éxito</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#sistemas">Sistemas</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#proyectos">Proyectos</a>
                 <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#metodologia">Metodología</a>
                 <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#calculadora">Calculadora</a>
                 <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#faq">Preguntas</a>
@@ -209,9 +195,6 @@
 
             <!-- Action Buttons -->
             <div class="hidden lg:flex items-center gap-3 z-10">
-                <a href="#contacto" class="text-xs font-bold px-4 py-2.5 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all">
-                    Solicitar Estudio
-                </a>
                 <a id="btnNavWhatsApp" class="text-xs font-bold px-5 py-2.5 rounded-full bg-primary text-white hover:bg-primary-hover hover:shadow-orange-glow transition-all duration-150 flex items-center gap-1.5 hover:scale-105 active:scale-95" href="https://wa.me/5491100000000?text=Hola,%20quiero%20cotizar%20un%20proyecto%20solar." target="_blank" rel="noopener noreferrer">
                     <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">chat</span>
                     WhatsApp
@@ -228,123 +211,114 @@
         <div id="mobileMenu" class="hidden lg:hidden bg-surface-dark/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 transition-all duration-300">
             <nav class="flex flex-col gap-3">
                 <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#soluciones">Soluciones por Sector</a>
-                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#sistemas">Tipos de Sistemas (On/Off/Híbrido)</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#sistemas">Tipos de Sistemas</a>
                 <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#proyectos">Casos de Éxito</a>
-                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#metodologia">Metodología de Trabajo</a>
-                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#calculadora">Calculadora de Ahorro</a>
-                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#faq">Preguntas Frecuentes</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#metodologia">Metodología</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#calculadora">Calculadora</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#faq">Preguntas</a>
                 <div class="pt-4 flex flex-col gap-2">
                     <a class="text-center font-bold text-xs px-5 py-3 rounded-full bg-primary text-white hover:bg-primary-hover flex items-center justify-center gap-2" href="https://wa.me/5491100000000?text=Hola,%20quiero%20hacer%20una%20consulta%20técnica." target="_blank">
                         <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">chat</span>
-                        Hablar con un Ingeniero
+                        Hablar por WhatsApp
                     </a>
                 </div>
             </nav>
         </div>
     </header>
 
-    <!-- Hero Section with Instant Calculator -->
-    <section class="relative min-h-[92vh] flex items-center pt-16 pb-16 overflow-hidden bg-[#0d0f12]">
-        <!-- Background Imagery & Ambient Glow (Clearly Visible & Realistic) -->
+    <!-- Hero Section (Clean, Spacious & Direct) -->
+    <section class="relative min-h-[90vh] flex items-center py-16 overflow-hidden bg-[#0d0f12]">
+        <!-- Background Imagery & Ambient Glow -->
         <div class="absolute inset-0 z-0">
-            <img class="w-full h-full object-cover object-center opacity-85 scale-100" src="https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=2070&q=90" alt="Paneles Solares Fotovoltaicos">
-            <!-- Subtle gradient overlays for text readability without darkening the image -->
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-85 scale-100" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD2Jl__7lu4xXhVSM6OlL6amL6dfYYnlOEFxS4qQh2EX4YB71o9J3hTeOwkUzBjYdHi7dvixm-1IjUFbVktFW5o-WNqf7pABIGrYRx5B5XhQnO7ZWQ2rUQtoiBU6w_G_v2exNQ4OHRtU-xpHAekEuLWz_x7dtNBaTRop-ybiNrkRtKTif5hYwaFrgZooxivCJBZtcae6CxsU1dSBCIw9ZdL831YaKrR5kgzPxdkDM86vWhoH2sLrjfo');"></div>
+            <!-- Subtle gradient overlay -->
             <div class="absolute inset-0 bg-gradient-to-r from-[#0d0f12]/90 via-[#0d0f12]/50 to-transparent"></div>
             <div class="absolute inset-0 bg-gradient-to-t from-[#0d0f12] via-transparent to-[#0d0f12]/30"></div>
-            <div class="absolute -top-32 -left-32 w-80 h-80 bg-primary/30 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -top-32 -left-32 w-80 h-80 bg-primary/25 rounded-full blur-3xl pointer-events-none"></div>
         </div>
 
         <div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <!-- Hero Left: Value Proposition (with subtle glass card for contrast) -->
-            <div class="lg:col-span-7 flex flex-col gap-6 bg-[#0d0f12]/60 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl reveal-up active">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/20 border border-primary/40 w-fit text-xs font-bold text-primary tracking-wide uppercase">
+            <!-- Hero Left: Simple, Powerful Message -->
+            <div class="lg:col-span-7 flex flex-col gap-5 reveal-up active">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/20 border border-primary/40 w-fit text-xs font-bold text-primary tracking-wide uppercase">
                     <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
-                    Especialistas en Energía Renovable
+                    Energía Solar en Argentina
                 </div>
                 
-                <h1 class="text-3xl sm:text-5xl lg:text-[50px] font-extrabold text-white max-w-3xl leading-[1.15] tracking-tight">
-                    Transformá la Radiación Solar en <span class="text-primary text-orange-glow">Ahorro Real y Autonomía</span>
+                <h1 class="text-3xl sm:text-5xl lg:text-[48px] font-extrabold text-white max-w-2xl leading-[1.15] tracking-tight">
+                    Ahorrá hasta el 90% con <span class="text-primary text-orange-glow">Energía Solar</span>
                 </h1>
                 
-                <p class="text-sm sm:text-base text-gray-200 max-w-2xl leading-relaxed font-normal">
-                    Proyectos fotovoltaicos llave en mano para <strong>residencias, industrias y el campo</strong>. Reducí hasta un 90% tu factura eléctrica con ingeniería certificada y módulos Tier-1 garantizados por 25 años.
+                <p class="text-base text-gray-200 max-w-xl leading-relaxed font-normal">
+                    Instalaciones fotovoltaicas llave en mano para <strong>hogares, industrias y campos</strong>. Generá tu propia electricidad y blindate ante aumentos y cortes de luz.
                 </p>
 
-                <!-- Quick Solution Badges -->
+                <!-- Quick Pills -->
                 <div class="flex flex-wrap gap-2.5 pt-1">
-                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#casas">
-                        <span class="material-symbols-outlined text-sm text-primary">home</span> Residencial & Casas
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold bg-black/40 backdrop-blur-sm" href="#casas">
+                        🏠 Casas
                     </a>
-                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#industria">
-                        <span class="material-symbols-outlined text-sm text-primary">factory</span> Industrias & Galpones
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold bg-black/40 backdrop-blur-sm" href="#industria">
+                        🏭 Industrias
                     </a>
-                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#agro">
-                        <span class="material-symbols-outlined text-sm text-primary">agriculture</span> Agro & Bombeo Solar
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold bg-black/40 backdrop-blur-sm" href="#agro">
+                        🌾 Agro & Bombeo
                     </a>
                 </div>
 
-                <!-- Trust Metrics / Social Proof -->
-                <div class="grid grid-cols-3 gap-6 pt-5 border-t border-white/15 max-w-lg mt-1">
+                <!-- Trust Badges -->
+                <div class="grid grid-cols-3 gap-6 pt-4 border-t border-white/15 max-w-md">
                     <div>
-                        <span class="block text-2xl md:text-3xl font-black text-white">+600</span>
-                        <span class="text-xs text-gray-400 font-medium">Instalaciones activas</span>
+                        <span class="block text-2xl font-black text-white">+600</span>
+                        <span class="text-xs text-gray-400">Instalaciones</span>
                     </div>
                     <div>
-                        <span class="block text-2xl md:text-3xl font-black text-white">25 Años</span>
-                        <span class="text-xs text-gray-400 font-medium">Garantía de potencia</span>
+                        <span class="block text-2xl font-black text-white">25 Años</span>
+                        <span class="text-xs text-gray-400">Garantía</span>
                     </div>
                     <div>
-                        <span class="block text-2xl md:text-3xl font-black text-white">Hasta 90%</span>
-                        <span class="text-xs text-gray-400 font-medium">Ahorro mensual</span>
+                        <span class="block text-2xl font-black text-white">90%</span>
+                        <span class="text-xs text-gray-400">Ahorro en Luz</span>
                     </div>
                 </div>
             </div>
 
-            <!-- Hero Right: Interactive Solar Calculator Widget -->
-            <div class="lg:col-span-5 reveal-up active" style="transition-delay: 150ms;">
-                <div class="bg-[#181818]/90 backdrop-blur-xl rounded-3xl p-7 md:p-8 border border-white/15 shadow-2xl relative overflow-hidden" id="calculadora">
-                    <!-- Accent top line -->
-                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-orange-400 to-amber-300"></div>
-
-                    <div class="flex items-center justify-between mb-3">
-                        <div class="flex items-center gap-2 text-primary font-bold text-xs tracking-widest uppercase">
-                            <span class="material-symbols-outlined text-base">calculate</span>
-                            Calculadora Solar Instantánea
-                        </div>
-                        <span class="text-[10px] bg-primary/20 text-primary border border-primary/30 font-bold px-2 py-0.5 rounded-full">Argentina 2026</span>
+            <!-- Hero Right: Clean Interactive Calculator -->
+            <div class="lg:col-span-5 reveal-up active" style="transition-delay: 100ms;">
+                <div class="bg-[#181818]/95 backdrop-blur-xl rounded-3xl p-6 sm:p-7 border border-white/15 shadow-2xl relative" id="calculadora">
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-primary font-bold text-xs tracking-widest uppercase flex items-center gap-1">
+                            <span class="material-symbols-outlined text-sm">calculate</span> Calculadora Solar
+                        </span>
+                        <span class="text-[10px] bg-primary/20 text-primary font-bold px-2 py-0.5 rounded-full">Estimación Gratis</span>
                     </div>
                     
-                    <h3 class="text-xl md:text-2xl font-bold text-white mb-1">Calculá tu Ahorro Estimado</h3>
-                    <p class="text-gray-400 mb-5 text-xs leading-relaxed">Seleccioná tu tipo de inmueble y factura mensual para dimensionar tu sistema.</p>
+                    <h3 class="text-xl font-bold text-white mb-1">Simulá tu Ahorro</h3>
+                    <p class="text-gray-400 mb-4 text-xs">Calculá la potencia y el ahorro mensual estimado.</p>
 
-                    <form id="solarCalculatorForm" class="flex flex-col gap-4">
+                    <form id="solarCalculatorForm" class="flex flex-col gap-3.5">
                         <div class="grid grid-cols-2 gap-3">
-                            <!-- Tipo de instalación -->
-                            <div class="flex flex-col gap-1.5">
-                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Tipo de Inmueble</label>
+                            <div class="flex flex-col gap-1">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase">Inmueble</label>
                                 <div class="relative">
-                                    <select id="calcType" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
-                                        <option value="residencial" selected>Residencial / Hogar</option>
-                                        <option value="empresa">Empresa / Industria</option>
-                                        <option value="campo">Campo / Agro / Riego</option>
+                                    <select id="calcType" class="w-full px-3 py-2 rounded-xl border border-white/20 bg-black/40 text-white text-xs font-semibold focus:border-primary outline-none appearance-none cursor-pointer">
+                                        <option value="residencial" selected>Residencial</option>
+                                        <option value="empresa">Empresa</option>
+                                        <option value="campo">Campo / Agro</option>
                                     </select>
                                     <span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
                                 </div>
                             </div>
 
-                            <!-- Provincia -->
-                            <div class="flex flex-col gap-1.5">
-                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Provincia</label>
+                            <div class="flex flex-col gap-1">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase">Provincia</label>
                                 <div class="relative">
-                                    <select id="calcProvince" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
+                                    <select id="calcProvince" class="w-full px-3 py-2 rounded-xl border border-white/20 bg-black/40 text-white text-xs font-semibold focus:border-primary outline-none appearance-none cursor-pointer">
                                         <option value="ba" selected>Buenos Aires</option>
                                         <option value="caba">CABA</option>
                                         <option value="cba">Córdoba</option>
                                         <option value="sf">Santa Fe</option>
-                                        <option value="mza">Mendoza / Cuyo</option>
-                                        <option value="er">Entre Ríos</option>
-                                        <option value="nqn">Neuquén / Río Negro</option>
-                                        <option value="salta">Salta / Jujuy (NOA)</option>
+                                        <option value="mza">Mendoza</option>
                                         <option value="otra">Otra provincia</option>
                                     </select>
                                     <span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
@@ -352,69 +326,55 @@
                             </div>
                         </div>
 
-                        <!-- Distribuidora Eléctrica -->
-                        <div class="flex flex-col gap-1.5">
-                            <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Distribuidora / Tarifa</label>
+                        <!-- Distribuidora Eléctrica (oculta select si se prefiere o limpio) -->
+                        <div class="flex flex-col gap-1">
+                            <label class="text-[11px] font-bold text-gray-400 uppercase">Distribuidora</label>
                             <div class="relative">
-                                <select id="calcDistributor" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
+                                <select id="calcDistributor" class="w-full px-3 py-2 rounded-xl border border-white/20 bg-black/40 text-white text-xs font-semibold focus:border-primary outline-none appearance-none cursor-pointer">
                                     <option value="edenor">Edenor</option>
                                     <option value="edesur">Edesur</option>
-                                    <option value="edelap">Edelap / Cooperativas PBA</option>
                                     <option value="epec">EPEC (Córdoba)</option>
                                     <option value="epe">EPE (Santa Fe)</option>
                                     <option value="edemsa">Edemsa (Mendoza)</option>
-                                    <option value="otra">Otra Cooperativa / Red Aislada</option>
+                                    <option value="otra">Otra Cooperativa / Red</option>
                                 </select>
                                 <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
                             </div>
                         </div>
 
-                        <!-- Factura Range Slider -->
-                        <div class="flex flex-col gap-2 pt-1">
-                            <div class="flex justify-between items-center">
-                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Factura mensual promedio</label>
-                                <span id="billDisplayValue" class="text-primary font-extrabold text-base">$150.000 ARS</span>
-                            </div>
-                            <input id="calcBillSlider" class="w-full h-2.5 bg-white/20 rounded-lg appearance-none cursor-pointer accent-primary" max="1500000" min="30000" step="10000" type="range" value="150000">
-                            <div class="flex justify-between text-[11px] text-gray-500 font-medium">
-                                <span>$30.000</span>
-                                <span>$750.000</span>
-                                <span>$1.500.000+</span>
-                            </div>
-                        </div>
-
-                        <!-- System Type Preference -->
+                        <!-- Slider Factura -->
                         <div class="flex flex-col gap-1.5 pt-1">
-                            <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Modalidad Requerida</label>
-                            <div class="grid grid-cols-3 gap-2">
-                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
-                                    <input type="radio" name="systemMode" value="ongrid" checked class="hidden peer">
-                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">On-Grid</span>
-                                    <span class="text-[10px] text-gray-500">Ahorro Red</span>
-                                </label>
-                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
-                                    <input type="radio" name="systemMode" value="hibrido" class="hidden peer">
-                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">Híbrido</span>
-                                    <span class="text-[10px] text-gray-500">+ Baterías</span>
-                                </label>
-                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
-                                    <input type="radio" name="systemMode" value="offgrid" class="hidden peer">
-                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">Off-Grid</span>
-                                    <span class="text-[10px] text-gray-500">100% Aislado</span>
-                                </label>
+                            <div class="flex justify-between items-center">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase">Factura de Luz Promedio</label>
+                                <span id="billDisplayValue" class="text-primary font-extrabold text-sm">$150.000 ARS</span>
                             </div>
+                            <input id="calcBillSlider" class="w-full h-2 bg-white/20 rounded-lg appearance-none cursor-pointer accent-primary" max="1500000" min="30000" step="10000" type="range" value="150000">
                         </div>
 
-                        <!-- Submit Button -->
-                        <button id="btnCalculate" class="mt-2 w-full py-4 rounded-2xl bg-primary text-white font-extrabold text-sm hover:bg-primary-hover hover:shadow-orange-glow transition-all duration-300 flex items-center justify-center gap-2 active:scale-95 shadow-md" type="button">
-                            <span>Ver Diagnóstico y Equipamiento</span>
+                        <!-- Modalidad -->
+                        <div class="grid grid-cols-3 gap-2 pt-1">
+                            <label class="flex flex-col items-center justify-center p-2 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                <input type="radio" name="systemMode" value="ongrid" checked class="hidden peer">
+                                <span class="peer-checked:text-primary peer-checked:font-bold text-xs text-gray-300">On-Grid</span>
+                                <span class="text-[9px] text-gray-500">Ahorro Red</span>
+                            </label>
+                            <label class="flex flex-col items-center justify-center p-2 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                <input type="radio" name="systemMode" value="hibrido" class="hidden peer">
+                                <span class="peer-checked:text-primary peer-checked:font-bold text-xs text-gray-300">Híbrido</span>
+                                <span class="text-[9px] text-gray-500">+ Baterías</span>
+                            </label>
+                            <label class="flex flex-col items-center justify-center p-2 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                <input type="radio" name="systemMode" value="offgrid" class="hidden peer">
+                                <span class="peer-checked:text-primary peer-checked:font-bold text-xs text-gray-300">Off-Grid</span>
+                                <span class="text-[9px] text-gray-500">Autónomo</span>
+                            </label>
+                        </div>
+
+                        <!-- Botón Calcular -->
+                        <button id="btnCalculate" class="mt-1 w-full py-3.5 rounded-xl bg-primary text-white font-bold text-xs hover:bg-primary-hover hover:shadow-orange-glow transition-all flex items-center justify-center gap-2 active:scale-95" type="button">
+                            <span>Calcular Ahorro y Paneles</span>
                             <span class="material-symbols-outlined text-sm">arrow_forward</span>
                         </button>
-
-                        <p class="text-center text-[11px] text-gray-500 flex items-center justify-center gap-1">
-                            <span class="material-symbols-outlined text-[13px]">lock</span>
-                            Cálculo técnico preliminar sin compromiso comercial.
-                        </p>
                     </form>
                 </div>
             </div>
