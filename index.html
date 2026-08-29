@@ -244,45 +244,47 @@
     </header>
 
     <!-- Hero Section with Instant Calculator -->
-    <section class="relative min-h-[92vh] flex items-center pt-16 pb-16 overflow-hidden bg-surface-dark">
-        <!-- Background Imagery & Ambient Glow -->
+    <section class="relative min-h-[92vh] flex items-center pt-16 pb-16 overflow-hidden bg-[#0d0f12]">
+        <!-- Background Imagery & Ambient Glow (Clearly Visible & Realistic) -->
         <div class="absolute inset-0 z-0">
-            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40" style="background-image: url('https://lh3.googleusercontent.com/aida/AEtjO1VuhVSwLk1f5EBbXBBUJ_ooalmx-cpad-DJzEQi71xqH51h5SNvjA7mc4OIVryZjZEbgqXYP_-qUZ2v3zs5UfLK2kiWn62t8dcnaPWIUwR2rMJR59X5xBsZvTMY23v4NOfaoOnCE1rXyIflNZQaeWUdwBFgs-f_DGtKeah8Jo1krtDAiRRQJYZNaa7p2i2CkmfSI8HjY3BhcG7gFrTLTMXhzzXNMd8tvj7KMto6bxByxMOMvsnR1bOLBPA');"></div>
-            <div class="absolute inset-0 bg-gradient-to-r from-surface-dark/95 via-surface-dark/85 to-surface-dark/60"></div>
-            <div class="absolute -top-40 -left-40 w-96 h-96 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+            <img class="w-full h-full object-cover object-center opacity-85 scale-100" src="https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=2070&q=90" alt="Paneles Solares Fotovoltaicos">
+            <!-- Subtle gradient overlays for text readability without darkening the image -->
+            <div class="absolute inset-0 bg-gradient-to-r from-[#0d0f12]/90 via-[#0d0f12]/50 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-[#0d0f12] via-transparent to-[#0d0f12]/30"></div>
+            <div class="absolute -top-32 -left-32 w-80 h-80 bg-primary/30 rounded-full blur-3xl pointer-events-none"></div>
         </div>
 
-        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <!-- Hero Left: Value Proposition -->
-            <div class="lg:col-span-7 flex flex-col gap-6 reveal-up active">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 w-fit text-xs font-bold text-primary tracking-wide uppercase">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Hero Left: Value Proposition (with subtle glass card for contrast) -->
+            <div class="lg:col-span-7 flex flex-col gap-6 bg-[#0d0f12]/60 backdrop-blur-md p-6 sm:p-8 rounded-3xl border border-white/10 shadow-2xl reveal-up active">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/20 border border-primary/40 w-fit text-xs font-bold text-primary tracking-wide uppercase">
                     <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
                     Especialistas en Energía Renovable
                 </div>
                 
-                <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-white max-w-3xl leading-[1.12] tracking-tight">
+                <h1 class="text-3xl sm:text-5xl lg:text-[50px] font-extrabold text-white max-w-3xl leading-[1.15] tracking-tight">
                     Transformá la Radiación Solar en <span class="text-primary text-orange-glow">Ahorro Real y Autonomía</span>
                 </h1>
                 
-                <p class="text-base sm:text-lg text-gray-300 max-w-2xl leading-relaxed">
+                <p class="text-sm sm:text-base text-gray-200 max-w-2xl leading-relaxed font-normal">
                     Proyectos fotovoltaicos llave en mano para <strong>residencias, industrias y el campo</strong>. Reducí hasta un 90% tu factura eléctrica con ingeniería certificada y módulos Tier-1 garantizados por 25 años.
                 </p>
 
                 <!-- Quick Solution Badges -->
                 <div class="flex flex-wrap gap-2.5 pt-1">
-                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#casas">
+                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#casas">
                         <span class="material-symbols-outlined text-sm text-primary">home</span> Residencial & Casas
                     </a>
-                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#industria">
+                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#industria">
                         <span class="material-symbols-outlined text-sm text-primary">factory</span> Industrias & Galpones
                     </a>
-                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#agro">
+                    <a class="px-4 py-2 rounded-full border border-white/30 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-black/40 backdrop-blur-sm flex items-center gap-1.5" href="#agro">
                         <span class="material-symbols-outlined text-sm text-primary">agriculture</span> Agro & Bombeo Solar
                     </a>
                 </div>
 
                 <!-- Trust Metrics / Social Proof -->
-                <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10 max-w-lg mt-2">
+                <div class="grid grid-cols-3 gap-6 pt-5 border-t border-white/15 max-w-lg mt-1">
                     <div>
                         <span class="block text-2xl md:text-3xl font-black text-white">+600</span>
                         <span class="text-xs text-gray-400 font-medium">Instalaciones activas</span>
