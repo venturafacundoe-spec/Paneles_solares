@@ -1,7 +1,1471 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Energía Solar | Instalación de Sistemas Fotovoltaicos en Argentina</title>
+    <meta name="description" content="Soluciones llave en mano de energía solar para casas, industrias y el agro. Ahorrá hasta el 90% en la factura eléctrica con ingeniería fotovoltaica certificada y paneles Tier-1.">
+
+    <!-- Google Fonts & Material Symbols -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+
+    <!-- Tailwind Configuration matching Stitch tokens -->
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#f37021",
+                        "primary-hover": "#d85c12",
+                        "primary-light": "#ffdbcb",
+                        "primary-fixed": "#ffdbcb",
+                        "surface-dark": "#121212",
+                        "surface-card-dark": "#1a1a1a",
+                        "background": "#f9f9f9",
+                        "surface": "#ffffff",
+                        "surface-container": "#f1f3f5",
+                        "surface-container-low": "#f8f9fa",
+                        "surface-container-lowest": "#ffffff",
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#584237",
+                        "whatsapp-green": "#25D366",
+                        "status-on-grid": "#00A859",
+                        "status-off-grid": "#F37021",
+                        "status-hybrid": "#007AFF"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "3xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "body": ["Plus Jakarta Sans", "sans-serif"],
+                        "headline": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    boxShadow: {
+                        'level-1': '0px 4px 20px rgba(0, 0, 0, 0.05)',
+                        'level-2': '0px 12px 32px rgba(0, 0, 0, 0.12)',
+                        'orange-glow': '0 4px 18px 0 rgba(243, 112, 33, 0.42)',
+                        'orange-glow-lg': '0 8px 30px 0 rgba(243, 112, 33, 0.5)'
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Custom Embedded Styles -->
+    <style>
+        :root {
+            --primary: #f37021;
+            --primary-hover: #d85c12;
+            --surface-dark: #121212;
+            --background: #f9f9f9;
+            --on-surface: #1a1c1c;
+        }
+        html {
+            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: var(--background);
+            color: var(--on-surface);
+        }
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+            will-change: opacity, transform;
+        }
+        .reveal-up.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .text-orange-glow {
+            text-shadow: 0 0 20px rgba(243, 112, 33, 0.55);
+        }
+        .shadow-orange-glow {
+            box-shadow: 0 6px 24px 0 rgba(243, 112, 33, 0.4);
+        }
+        .shadow-level-1 {
+            box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .shadow-level-2 {
+            box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.08);
+        }
+        input[type=range] {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 8px;
+            border-radius: 4px;
+            background: rgba(255, 255, 255, 0.2);
+            outline: none;
+        }
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #f37021;
+            cursor: pointer;
+            box-shadow: 0 0 14px rgba(243, 112, 33, 0.9), 0 2px 5px rgba(0,0,0,0.3);
+            border: 2.5px solid #ffffff;
+            transition: transform 0.15s ease-in-out;
+        }
+        input[type=range]::-webkit-slider-thumb:hover {
+            transform: scale(1.2);
+        }
+        input[type=range]::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #f37021;
+            cursor: pointer;
+            box-shadow: 0 0 14px rgba(243, 112, 33, 0.9), 0 2px 5px rgba(0,0,0,0.3);
+            border: 2.5px solid #ffffff;
+            transition: transform 0.15s ease-in-out;
+        }
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #141414;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #f37021;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a04100;
+        }
+        ::selection {
+            background-color: #f37021;
+            color: #ffffff;
+        }
+        .tab-btn.active {
+            background-color: #f37021 !important;
+            color: #ffffff !important;
+            box-shadow: 0 4px 14px 0 rgba(243, 112, 33, 0.39);
+        }
+        .tab-btn:not(.active) {
+            background-color: transparent;
+            color: #6b7280;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body antialiased overflow-x-hidden selection:bg-primary selection:text-white">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-surface-dark via-[#1e1a17] to-surface-dark text-white text-[11px] md:text-xs py-2 px-4 border-b border-white/10 text-center font-medium">
+        <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 md:gap-4 flex-wrap">
+            <span class="inline-flex items-center gap-1 text-primary font-bold">
+                <span class="material-symbols-outlined text-sm">bolt</span> Ley 27.424 de Generación Distribuida
+            </span>
+            <span class="hidden sm:inline text-gray-500">•</span>
+            <span class="text-gray-300">Inyectá tus excedentes a la red y obtené créditos en tu factura</span>
+            <span class="hidden sm:inline text-gray-500">•</span>
+            <a href="#calculadora" class="text-primary font-bold hover:underline flex items-center gap-0.5">
+                Simular Ahorro <span class="material-symbols-outlined text-[13px]">arrow_forward</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 left-0 w-full z-50 transition-all duration-300 bg-surface-dark/90 backdrop-blur-md border-b border-white/10" id="main-header">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Generic Logo & Brand for Showcase -->
+            <a class="flex items-center gap-3 z-10 hover:opacity-90 transition-opacity" href="#">
+                <div class="w-10 h-10 rounded-xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary shadow-orange-glow">
+                    <span class="material-symbols-outlined text-2xl">solar_power</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-lg md:text-xl font-black text-white tracking-tight leading-none flex items-center gap-1">
+                        ENERGÍA <span class="text-primary">SOLAR</span>
+                    </span>
+                    <span class="text-[10px] text-gray-400 font-semibold tracking-wider uppercase">Sistemas Fotovoltaicos</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden lg:flex items-center gap-7 z-10">
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#soluciones">Soluciones</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#sistemas">Tipos de Sistemas</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#proyectos">Casos de Éxito</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#metodologia">Metodología</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#calculadora">Calculadora</a>
+                <a class="text-xs md:text-sm font-bold text-gray-300 hover:text-primary transition-colors tracking-wide" href="#faq">Preguntas</a>
+            </nav>
+
+            <!-- Action Buttons -->
+            <div class="hidden lg:flex items-center gap-3 z-10">
+                <a href="#contacto" class="text-xs font-bold px-4 py-2.5 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all">
+                    Solicitar Estudio
+                </a>
+                <a id="btnNavWhatsApp" class="text-xs font-bold px-5 py-2.5 rounded-full bg-primary text-white hover:bg-primary-hover hover:shadow-orange-glow transition-all duration-150 flex items-center gap-1.5 hover:scale-105 active:scale-95" href="https://wa.me/5491100000000?text=Hola,%20quiero%20cotizar%20un%20proyecto%20solar." target="_blank" rel="noopener noreferrer">
+                    <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">chat</span>
+                    WhatsApp
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="mobileMenuBtn" class="lg:hidden text-primary z-10 p-2 focus:outline-none" aria-label="Abrir menú">
+                <span class="material-symbols-outlined text-[28px]" id="mobileMenuIcon">menu</span>
+            </button>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-surface-dark/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 transition-all duration-300">
+            <nav class="flex flex-col gap-3">
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#soluciones">Soluciones por Sector</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#sistemas">Tipos de Sistemas (On/Off/Híbrido)</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#proyectos">Casos de Éxito</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#metodologia">Metodología de Trabajo</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#calculadora">Calculadora de Ahorro</a>
+                <a class="mobile-nav-link text-sm font-bold text-gray-200 hover:text-primary py-2 border-b border-white/5" href="#faq">Preguntas Frecuentes</a>
+                <div class="pt-4 flex flex-col gap-2">
+                    <a class="text-center font-bold text-xs px-5 py-3 rounded-full bg-primary text-white hover:bg-primary-hover flex items-center justify-center gap-2" href="https://wa.me/5491100000000?text=Hola,%20quiero%20hacer%20una%20consulta%20técnica." target="_blank">
+                        <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        Hablar con un Ingeniero
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section with Instant Calculator -->
+    <section class="relative min-h-[92vh] flex items-center pt-16 pb-16 overflow-hidden bg-surface-dark">
+        <!-- Background Imagery & Ambient Glow -->
+        <div class="absolute inset-0 z-0">
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-40" style="background-image: url('https://lh3.googleusercontent.com/aida/AEtjO1VuhVSwLk1f5EBbXBBUJ_ooalmx-cpad-DJzEQi71xqH51h5SNvjA7mc4OIVryZjZEbgqXYP_-qUZ2v3zs5UfLK2kiWn62t8dcnaPWIUwR2rMJR59X5xBsZvTMY23v4NOfaoOnCE1rXyIflNZQaeWUdwBFgs-f_DGtKeah8Jo1krtDAiRRQJYZNaa7p2i2CkmfSI8HjY3BhcG7gFrTLTMXhzzXNMd8tvj7KMto6bxByxMOMvsnR1bOLBPA');"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-surface-dark/95 via-surface-dark/85 to-surface-dark/60"></div>
+            <div class="absolute -top-40 -left-40 w-96 h-96 bg-primary/20 rounded-full blur-3xl pointer-events-none"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Hero Left: Value Proposition -->
+            <div class="lg:col-span-7 flex flex-col gap-6 reveal-up active">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/15 border border-primary/30 w-fit text-xs font-bold text-primary tracking-wide uppercase">
+                    <span class="w-2 h-2 rounded-full bg-primary animate-ping"></span>
+                    Especialistas en Energía Renovable
+                </div>
+                
+                <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-extrabold text-white max-w-3xl leading-[1.12] tracking-tight">
+                    Transformá la Radiación Solar en <span class="text-primary text-orange-glow">Ahorro Real y Autonomía</span>
+                </h1>
+                
+                <p class="text-base sm:text-lg text-gray-300 max-w-2xl leading-relaxed">
+                    Proyectos fotovoltaicos llave en mano para <strong>residencias, industrias y el campo</strong>. Reducí hasta un 90% tu factura eléctrica con ingeniería certificada y módulos Tier-1 garantizados por 25 años.
+                </p>
+
+                <!-- Quick Solution Badges -->
+                <div class="flex flex-wrap gap-2.5 pt-1">
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#casas">
+                        <span class="material-symbols-outlined text-sm text-primary">home</span> Residencial & Casas
+                    </a>
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#industria">
+                        <span class="material-symbols-outlined text-sm text-primary">factory</span> Industrias & Galpones
+                    </a>
+                    <a class="px-4 py-2 rounded-full border border-white/20 text-white hover:border-primary hover:text-primary transition-all text-xs font-bold tracking-wide bg-surface-dark/50 backdrop-blur-sm flex items-center gap-1.5" href="#agro">
+                        <span class="material-symbols-outlined text-sm text-primary">agriculture</span> Agro & Bombeo Solar
+                    </a>
+                </div>
+
+                <!-- Trust Metrics / Social Proof -->
+                <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/10 max-w-lg mt-2">
+                    <div>
+                        <span class="block text-2xl md:text-3xl font-black text-white">+600</span>
+                        <span class="text-xs text-gray-400 font-medium">Instalaciones activas</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl md:text-3xl font-black text-white">25 Años</span>
+                        <span class="text-xs text-gray-400 font-medium">Garantía de potencia</span>
+                    </div>
+                    <div>
+                        <span class="block text-2xl md:text-3xl font-black text-white">Hasta 90%</span>
+                        <span class="text-xs text-gray-400 font-medium">Ahorro mensual</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Right: Interactive Solar Calculator Widget -->
+            <div class="lg:col-span-5 reveal-up active" style="transition-delay: 150ms;">
+                <div class="bg-[#181818]/90 backdrop-blur-xl rounded-3xl p-7 md:p-8 border border-white/15 shadow-2xl relative overflow-hidden" id="calculadora">
+                    <!-- Accent top line -->
+                    <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-primary via-orange-400 to-amber-300"></div>
+
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2 text-primary font-bold text-xs tracking-widest uppercase">
+                            <span class="material-symbols-outlined text-base">calculate</span>
+                            Calculadora Solar Instantánea
+                        </div>
+                        <span class="text-[10px] bg-primary/20 text-primary border border-primary/30 font-bold px-2 py-0.5 rounded-full">Argentina 2026</span>
+                    </div>
+                    
+                    <h3 class="text-xl md:text-2xl font-bold text-white mb-1">Calculá tu Ahorro Estimado</h3>
+                    <p class="text-gray-400 mb-5 text-xs leading-relaxed">Seleccioná tu tipo de inmueble y factura mensual para dimensionar tu sistema.</p>
+
+                    <form id="solarCalculatorForm" class="flex flex-col gap-4">
+                        <div class="grid grid-cols-2 gap-3">
+                            <!-- Tipo de instalación -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Tipo de Inmueble</label>
+                                <div class="relative">
+                                    <select id="calcType" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
+                                        <option value="residencial" selected>Residencial / Hogar</option>
+                                        <option value="empresa">Empresa / Industria</option>
+                                        <option value="campo">Campo / Agro / Riego</option>
+                                    </select>
+                                    <span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
+                                </div>
+                            </div>
+
+                            <!-- Provincia -->
+                            <div class="flex flex-col gap-1.5">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Provincia</label>
+                                <div class="relative">
+                                    <select id="calcProvince" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
+                                        <option value="ba" selected>Buenos Aires</option>
+                                        <option value="caba">CABA</option>
+                                        <option value="cba">Córdoba</option>
+                                        <option value="sf">Santa Fe</option>
+                                        <option value="mza">Mendoza / Cuyo</option>
+                                        <option value="er">Entre Ríos</option>
+                                        <option value="nqn">Neuquén / Río Negro</option>
+                                        <option value="salta">Salta / Jujuy (NOA)</option>
+                                        <option value="otra">Otra provincia</option>
+                                    </select>
+                                    <span class="material-symbols-outlined absolute right-2.5 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Distribuidora Eléctrica -->
+                        <div class="flex flex-col gap-1.5">
+                            <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Distribuidora / Tarifa</label>
+                            <div class="relative">
+                                <select id="calcDistributor" class="w-full px-3 py-2.5 rounded-xl border border-white/20 bg-black/40 text-white focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none text-xs font-semibold cursor-pointer">
+                                    <option value="edenor">Edenor</option>
+                                    <option value="edesur">Edesur</option>
+                                    <option value="edelap">Edelap / Cooperativas PBA</option>
+                                    <option value="epec">EPEC (Córdoba)</option>
+                                    <option value="epe">EPE (Santa Fe)</option>
+                                    <option value="edemsa">Edemsa (Mendoza)</option>
+                                    <option value="otra">Otra Cooperativa / Red Aislada</option>
+                                </select>
+                                <span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 pointer-events-none text-sm">expand_more</span>
+                            </div>
+                        </div>
+
+                        <!-- Factura Range Slider -->
+                        <div class="flex flex-col gap-2 pt-1">
+                            <div class="flex justify-between items-center">
+                                <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Factura mensual promedio</label>
+                                <span id="billDisplayValue" class="text-primary font-extrabold text-base">$150.000 ARS</span>
+                            </div>
+                            <input id="calcBillSlider" class="w-full h-2.5 bg-white/20 rounded-lg appearance-none cursor-pointer accent-primary" max="1500000" min="30000" step="10000" type="range" value="150000">
+                            <div class="flex justify-between text-[11px] text-gray-500 font-medium">
+                                <span>$30.000</span>
+                                <span>$750.000</span>
+                                <span>$1.500.000+</span>
+                            </div>
+                        </div>
+
+                        <!-- System Type Preference -->
+                        <div class="flex flex-col gap-1.5 pt-1">
+                            <label class="text-[11px] font-bold text-gray-400 uppercase tracking-wide">Modalidad Requerida</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                    <input type="radio" name="systemMode" value="ongrid" checked class="hidden peer">
+                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">On-Grid</span>
+                                    <span class="text-[10px] text-gray-500">Ahorro Red</span>
+                                </label>
+                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                    <input type="radio" name="systemMode" value="hibrido" class="hidden peer">
+                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">Híbrido</span>
+                                    <span class="text-[10px] text-gray-500">+ Baterías</span>
+                                </label>
+                                <label class="flex flex-col items-center justify-center p-2.5 rounded-xl border border-white/20 bg-black/30 cursor-pointer hover:border-primary transition-all text-center">
+                                    <input type="radio" name="systemMode" value="offgrid" class="hidden peer">
+                                    <span class="peer-checked:text-primary peer-checked:font-extrabold text-xs text-gray-300">Off-Grid</span>
+                                    <span class="text-[10px] text-gray-500">100% Aislado</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button id="btnCalculate" class="mt-2 w-full py-4 rounded-2xl bg-primary text-white font-extrabold text-sm hover:bg-primary-hover hover:shadow-orange-glow transition-all duration-300 flex items-center justify-center gap-2 active:scale-95 shadow-md" type="button">
+                            <span>Ver Diagnóstico y Equipamiento</span>
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                        </button>
+
+                        <p class="text-center text-[11px] text-gray-500 flex items-center justify-center gap-1">
+                            <span class="material-symbols-outlined text-[13px]">lock</span>
+                            Cálculo técnico preliminar sin compromiso comercial.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner Technology / Marcas Tier-1 -->
+    <section class="py-10 bg-[#0c0c0c] border-y border-white/10 text-gray-400">
+        <div class="max-w-7xl mx-auto px-6">
+            <p class="text-center text-xs uppercase font-bold tracking-widest text-gray-500 mb-6">
+                Tecnología Certificada con Estándares Globales Tier-1
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-8 md:gap-14 opacity-70">
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> CanadianSolar</div>
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> LONGI Solar</div>
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> HUAWEI Solar</div>
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> Growatt</div>
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> Deye Inverters</div>
+                <div class="font-extrabold text-lg text-gray-300 tracking-wider flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-primary"></span> Victron Energy</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Soluciones Section -->
+    <section class="py-24 px-6 max-w-7xl mx-auto bg-surface" id="soluciones">
+        <div class="text-center mb-16 reveal-up active">
+            <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Soluciones Especializadas</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface mb-4">Ingeniería Solar Adaptada a Cada Sector</h2>
+            <p class="text-base md:text-lg text-gray-600 max-w-3xl mx-auto">
+                Desarrollamos soluciones personalizadas que optimizan el retorno de inversión, aseguran confiabilidad operativa y garantizan el cumplimiento normativo.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Casas Card -->
+            <div id="casas" class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 hover:shadow-level-2 transition-all duration-300 border border-gray-200 flex flex-col reveal-up active">
+                <div class="relative h-60 overflow-hidden">
+                    <img alt="Paneles solares para casas" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AEtjO1WeggWjnYPMQgkXVKqDwOSYosl8NerztZMkSkA1Eb39_MKqSpK9aGFaVUk-dRCVyiguJHLdy1ua2sirG_Q2FQNm6GnZfPc2THwlbj8tBPqeALjspmOB4163OvW0J52gjAL4y513VChmoVFZMSXf1EK4RMerRz5QUq1Nyi_GAPy_ONDAcUWDJI8r9F-hQ0_pGS-HlTLBUFE6_FKrSHkk7iG6WavOhoSlvPkI7kHcB5N92g8qQLwvYBeBgQ">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1 rounded-full text-xs font-bold text-primary flex items-center gap-1.5 shadow-sm">
+                        <span class="material-symbols-outlined text-[16px]">home</span> RESIDENCIAL
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-grow">
+                    <h3 class="text-xl font-bold text-on-surface mb-2">Energía Solar para Casas</h3>
+                    <p class="text-gray-600 mb-5 text-xs md:text-sm leading-relaxed">
+                        Sistemas on-grid, híbridos y off-grid con baterías de litio LiFePO4. Ahorrá hasta el 90% en la factura de luz y asegurá energía continua ante cortes de la red.
+                    </p>
+                    <ul class="text-xs text-gray-600 mb-6 space-y-2.5 flex-grow">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Respaldo instantáneo anti-cortes (Baterías Litio)</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Inyección de excedentes con medidor bidireccional</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Monitoreo en tiempo real desde tu smartphone</li>
+                    </ul>
+                    <button class="open-quote-btn w-full py-3 rounded-xl bg-surface-container hover:bg-primary hover:text-white text-on-surface font-bold text-xs transition-all flex items-center justify-center gap-2" data-category="Residencial">
+                        Cotizar para mi Casa <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Industria Card -->
+            <div id="industria" class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 hover:shadow-level-2 transition-all duration-300 border border-gray-200 flex flex-col reveal-up active" style="transition-delay: 100ms;">
+                <div class="relative h-60 overflow-hidden">
+                    <img alt="Energía solar para industrias" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AEtjO1XHPKcdetSt9_qsDUP26ExptLOiRVxwGJkDHykR5RDMkIxGO0NuwV78-6HdlhldPB8iZ8d8Un-ukNzJnY2WJnaSshEHy67VnGhs1L6HWFQ28hkJvCkTMa7v1b8G9lo-813xdKbdL7HcLyvT9MaGZDMyCrxypiYi3b1VWHuVGnX5Ofq-ozKkcQyW4Ha1LECM45uHl1ZHYKGXlvaN6anFM__i2KDpf8hGQWy0oXqFIbdNtZyhh8mdeVCD68Q">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1 rounded-full text-xs font-bold text-primary flex items-center gap-1.5 shadow-sm">
+                        <span class="material-symbols-outlined text-[16px]">factory</span> COMERCIAL & INDUSTRIA
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-grow">
+                    <h3 class="text-xl font-bold text-on-surface mb-2">Energía Solar para Industrias</h3>
+                    <p class="text-gray-600 mb-5 text-xs md:text-sm leading-relaxed">
+                        Plantas productivas, naves industriales y centros de distribución. Bajá picos de potencia contratada (Tarifas T2 y T3) y cumplí metas de sustentabilidad ESG.
+                    </p>
+                    <ul class="text-xs text-gray-600 mb-6 space-y-2.5 flex-grow">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Sistemas trifásicos On-Grid de alta potencia</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Tramitación integral de Usuario-Generador</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Amortización acelerada y reducción de costos OPEX</li>
+                    </ul>
+                    <button class="open-quote-btn w-full py-3 rounded-xl bg-surface-container hover:bg-primary hover:text-white text-on-surface font-bold text-xs transition-all flex items-center justify-center gap-2" data-category="Industria">
+                        Cotizar para mi Empresa <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Agro Card -->
+            <div id="agro" class="group bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 hover:shadow-level-2 transition-all duration-300 border border-gray-200 flex flex-col reveal-up active" style="transition-delay: 200ms;">
+                <div class="relative h-60 overflow-hidden">
+                    <img alt="Energía solar para el agro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida/AEtjO1XD2iqFaFgTo6CpwArlpN8rLZck1eIng6b0r9_2dHzCQGU3Pn2c-P7K1HRdW5_wz3Bhx4zkbgYkeNXEjDBIFaN2-WdW3nTZH78nalhsTK7-KWCgo2kv0Q2JZNDaK-xQm3TScbroJZ--IeAMnPAgCkgpPKVuDVW-GJRU0pR3S52LepWIF4INFjiqFadpMjcGQ2p4kB9WZN0dUtAGxoj-UlOMRoTZaXAonLgT6YdARt5VpflyNlUHPZKCHFU">
+                    <div class="absolute top-4 left-4 bg-white/95 backdrop-blur-md px-3.5 py-1 rounded-full text-xs font-bold text-primary flex items-center gap-1.5 shadow-sm">
+                        <span class="material-symbols-outlined text-[16px]">agriculture</span> CAMPO & AGRO
+                    </div>
+                </div>
+                <div class="p-7 flex flex-col flex-grow">
+                    <h3 class="text-xl font-bold text-on-surface mb-2">Energía Solar para el Agro</h3>
+                    <p class="text-gray-600 mb-5 text-xs md:text-sm leading-relaxed">
+                        Bombeo solar directo para aguadas y hacienda, electrificación de cascos de estancia y sistemas para riego por goteo o pivote central sin depender del gasoil.
+                    </p>
+                    <ul class="text-xs text-gray-600 mb-6 space-y-2.5 flex-grow">
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Bombeo solar directo (sumergible y superficie)</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> 100% Autónomo sin generador diésel ni ruidos</li>
+                        <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-base">check_circle</span> Sistemas trifásicos robustos para tambos y galpones</li>
+                    </ul>
+                    <button class="open-quote-btn w-full py-3 rounded-xl bg-surface-container hover:bg-primary hover:text-white text-on-surface font-bold text-xs transition-all flex items-center justify-center gap-2" data-category="Agro">
+                        Cotizar para mi Campo <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive System Types Section -->
+    <section class="py-24 bg-surface-container-low" id="sistemas">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12 reveal-up active">
+                <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Tecnología Fotovoltaica</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface mb-4">¿Cuál es el Sistema Ideal para Vos?</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-sm">Compará las diferentes modalidades de conexión y descubrí cuál se adapta mejor a tu propiedad.</p>
+            </div>
+
+            <!-- Tabs Switcher -->
+            <div class="flex justify-center mb-10 overflow-x-auto pb-2">
+                <div class="inline-flex p-1.5 rounded-2xl bg-white border border-gray-200 shadow-sm gap-1">
+                    <button class="system-tab-btn px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all tab-btn active" data-tab="ongrid">
+                        Conectado a Red (On-Grid)
+                    </button>
+                    <button class="system-tab-btn px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all tab-btn" data-tab="hibrido">
+                        Híbrido (+ Baterías)
+                    </button>
+                    <button class="system-tab-btn px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all tab-btn" data-tab="offgrid">
+                        Aislado (Off-Grid)
+                    </button>
+                    <button class="system-tab-btn px-5 py-2.5 rounded-xl font-bold text-xs md:text-sm transition-all tab-btn" data-tab="bombeo">
+                        Bombeo Solar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Contents -->
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-level-2 border border-gray-200">
+                <!-- Tab On-Grid -->
+                <div id="tab-ongrid" class="system-tab-content grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold mb-3">Máximo Ahorro Económico</span>
+                        <h3 class="text-2xl md:text-3xl font-extrabold text-on-surface mb-4">Sistema On-Grid (Conectado a la Red)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Genera energía durante el día para abastecer tu consumo inmediato. Si producís más de lo que consumís, el excedente se inyecta a la red eléctrica pública mediante un <strong>medidor bidireccional</strong>, otorgándote un crédito monetario en tu factura (Ley 27.424).
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">✅ Ventajas Principales</strong>
+                                <p class="text-gray-600">Menor costo de inversión inicial, amortización más rápida (3 a 5 años) y cero mantenimiento de baterías.</p>
+                            </div>
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">🎯 Ideal Para</strong>
+                                <p class="text-gray-600">Hogares con red eléctrica estable, comercios, oficinas y plantas industriales diurnas.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-surface-dark rounded-2xl p-6 text-white text-center flex flex-col justify-center items-center">
+                        <span class="material-symbols-outlined text-primary text-5xl mb-2">solar_power</span>
+                        <h4 class="font-bold text-lg mb-1">Ahorro hasta el 90%</h4>
+                        <p class="text-xs text-gray-400 mb-4">Inyección a la red con medidor bidireccional homologado</p>
+                        <a href="#contacto" class="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-all">Solicitar Estudio On-Grid</a>
+                    </div>
+                </div>
+
+                <!-- Tab Híbrido -->
+                <div id="tab-hibrido" class="system-tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-blue-800 text-xs font-bold mb-3">Ahorro + Blindaje Anti-Cortes</span>
+                        <h3 class="text-2xl md:text-3xl font-extrabold text-on-surface mb-4">Sistema Solar Híbrido</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Combina lo mejor de dos mundos: inyección de excedentes a la red para ahorro económico y un <strong>banco de baterías de litio LiFePO4</strong> que entra en funcionamiento automáticamente en milisegundos cuando hay un corte de luz.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">✅ Ventajas Principales</strong>
+                                <p class="text-gray-600">Energía 24/7 sin cortes, silencioso, automático y con vida útil de baterías superior a 15 años (6000+ ciclos).</p>
+                            </div>
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">🎯 Ideal Para</strong>
+                                <p class="text-gray-600">Viviendas en barrios cerrados, centros médicos, servidores, cámaras de frío y comercios críticos.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-surface-dark rounded-2xl p-6 text-white text-center flex flex-col justify-center items-center">
+                        <span class="material-symbols-outlined text-blue-400 text-5xl mb-2">battery_charging_full</span>
+                        <h4 class="font-bold text-lg mb-1">Respaldo Anti-Cortes 24/7</h4>
+                        <p class="text-xs text-gray-400 mb-4">Baterías de Litio LiFePO4 seguras y de carga ultrarrápida</p>
+                        <a href="#contacto" class="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-all">Solicitar Estudio Híbrido</a>
+                    </div>
+                </div>
+
+                <!-- Tab Off-Grid -->
+                <div id="tab-offgrid" class="system-tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-3 py-1 rounded-full bg-orange-100 text-orange-800 text-xs font-bold mb-3">100% Autonomía Energética</span>
+                        <h3 class="text-2xl md:text-3xl font-extrabold text-on-surface mb-4">Sistema Off-Grid (Aislado de la Red)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Diseñado específicamente para lugares donde la red eléctrica pública no llega o su extensión resulta inviable económicamente. Funciona de manera 100% autosuficiente con paneles solares, inversores cargadores y almacenamiento en baterías.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">✅ Ventajas Principales</strong>
+                                <p class="text-gray-600">Independencia total, elimina el costo y ruido del combustible, electricidad limpia en cualquier rincón del país.</p>
+                            </div>
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">🎯 Ideal Para</strong>
+                                <p class="text-gray-600">Cascos de estancia, cabañas en islas o sierras, obradores mineros y puestos rurales.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-surface-dark rounded-2xl p-6 text-white text-center flex flex-col justify-center items-center">
+                        <span class="material-symbols-outlined text-amber-400 text-5xl mb-2">power_off</span>
+                        <h4 class="font-bold text-lg mb-1">Autonomía Sin Red</h4>
+                        <p class="text-xs text-gray-400 mb-4">Generación y almacenamiento confiable en cualquier punto del país</p>
+                        <a href="#contacto" class="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-all">Solicitar Estudio Off-Grid</a>
+                    </div>
+                </div>
+
+                <!-- Tab Bombeo -->
+                <div id="tab-bombeo" class="system-tab-content hidden grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="inline-block px-3 py-1 rounded-full bg-cyan-100 text-cyan-800 text-xs font-bold mb-3">Agua Sin Combustible</span>
+                        <h3 class="text-2xl md:text-3xl font-extrabold text-on-surface mb-4">Bombeo Solar Directo</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">
+                            Alimenta bombas de agua sumergibles o de superficie directamente con la energía del sol, sin necesidad de baterías ni generadores diésel. El agua extraída se almacena en tanques australianos o bebederos.
+                        </p>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">✅ Ventajas Principales</strong>
+                                <p class="text-gray-600">Cero gasto en combustible fósil, arranque suave de bomba por variador solar y funcionamiento automático con luz solar.</p>
+                            </div>
+                            <div class="bg-surface-container-low p-4 rounded-xl border border-gray-100">
+                                <strong class="text-on-surface block mb-1">🎯 Ideal Para</strong>
+                                <p class="text-gray-600">Aguadas ganaderas, riego por goteo o pivote, llenado de represas y abastecimiento rural.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-surface-dark rounded-2xl p-6 text-white text-center flex flex-col justify-center items-center">
+                        <span class="material-symbols-outlined text-cyan-400 text-5xl mb-2">water_drop</span>
+                        <h4 class="font-bold text-lg mb-1">Bombeo Solar Directo</h4>
+                        <p class="text-xs text-gray-400 mb-4">Caudales continuos para ganadería y agricultura intensiva</p>
+                        <a href="#contacto" class="px-5 py-2.5 rounded-xl bg-primary hover:bg-primary-hover text-white text-xs font-bold transition-all">Cotizar Bombeo Solar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Casos de Éxito / Proyectos Realizados -->
+    <section class="py-24 px-6 max-w-7xl mx-auto bg-surface" id="proyectos">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 reveal-up active">
+            <div>
+                <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Experiencia Comprobada</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface">Casos de Éxito e Instalaciones Reales</h2>
+            </div>
+            <!-- Project Filter Buttons -->
+            <div class="flex gap-2 mt-4 md:mt-0 flex-wrap">
+                <button class="project-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-primary text-white" data-filter="all">Todos</button>
+                <button class="project-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-surface-container text-gray-600 hover:text-primary" data-filter="residencial">Residencial</button>
+                <button class="project-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-surface-container text-gray-600 hover:text-primary" data-filter="industria">Industria</button>
+                <button class="project-filter-btn px-4 py-2 rounded-xl text-xs font-bold bg-surface-container text-gray-600 hover:text-primary" data-filter="agro">Agro</button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Project 1: Industria -->
+            <div class="project-card bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 border border-gray-200 flex flex-col reveal-up active" data-category="industria">
+                <div class="relative h-56">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XHPKcdetSt9_qsDUP26ExptLOiRVxwGJkDHykR5RDMkIxGO0NuwV78-6HdlhldPB8iZ8d8Un-ukNzJnY2WJnaSshEHy67VnGhs1L6HWFQ28hkJvCkTMa7v1b8G9lo-813xdKbdL7HcLyvT9MaGZDMyCrxypiYi3b1VWHuVGnX5Ofq-ozKkcQyW4Ha1LECM45uHl1ZHYKGXlvaN6anFM__i2KDpf8hGQWy0oXqFIbdNtZyhh8mdeVCD68Q" alt="Planta Logística">
+                    <span class="absolute top-4 left-4 bg-surface-dark/90 text-white text-[11px] font-bold px-3 py-1 rounded-full">Pilar, Buenos Aires</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-xs font-bold text-primary mb-1 uppercase">Centro Logístico & Galpón</div>
+                    <h4 class="font-extrabold text-lg text-on-surface mb-3">Instalación On-Grid 85 kWp</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs bg-surface-container-low p-3 rounded-xl mb-4">
+                        <div><span class="text-gray-500 block">Paneles:</span> <strong>154 de 550W</strong></div>
+                        <div><span class="text-gray-500 block">Ahorro Red:</span> <strong class="text-emerald-600">82% Mensual</strong></div>
+                        <div><span class="text-gray-500 block">Inversor:</span> <strong>2 x 40kW Smart</strong></div>
+                        <div><span class="text-gray-500 block">Retorno (ROI):</span> <strong>3.4 Años</strong></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Agro -->
+            <div class="project-card bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 border border-gray-200 flex flex-col reveal-up active" data-category="agro" style="transition-delay: 100ms;">
+                <div class="relative h-56">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1XD2iqFaFgTo6CpwArlpN8rLZck1eIng6b0r9_2dHzCQGU3Pn2c-P7K1HRdW5_wz3Bhx4zkbgYkeNXEjDBIFaN2-WdW3nTZH78nalhsTK7-KWCgo2kv0Q2JZNDaK-xQm3TScbroJZ--IeAMnPAgCkgpPKVuDVW-GJRU0pR3S52LepWIF4INFjiqFadpMjcGQ2p4kB9WZN0dUtAGxoj-UlOMRoTZaXAonLgT6YdARt5VpflyNlUHPZKCHFU" alt="Establecimiento Agropecuario">
+                    <span class="absolute top-4 left-4 bg-surface-dark/90 text-white text-[11px] font-bold px-3 py-1 rounded-full">Pergamino, Buenos Aires</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-xs font-bold text-primary mb-1 uppercase">Establecimiento Rural Ganadero</div>
+                    <h4 class="font-extrabold text-lg text-on-surface mb-3">Bombeo Solar Directo 15 HP</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs bg-surface-container-low p-3 rounded-xl mb-4">
+                        <div><span class="text-gray-500 block">Caudal:</span> <strong>45.000 Lts/día</strong></div>
+                        <div><span class="text-gray-500 block">Gasto Diésel:</span> <strong class="text-emerald-600">0 Litros / mes</strong></div>
+                        <div><span class="text-gray-500 block">Paneles:</span> <strong>24 Módulos</strong></div>
+                        <div><span class="text-gray-500 block">Variador:</span> <strong>Solar Smart 11kW</strong></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Residencial -->
+            <div class="project-card bg-surface-container-lowest rounded-3xl overflow-hidden shadow-level-1 border border-gray-200 flex flex-col reveal-up active" data-category="residencial" style="transition-delay: 200ms;">
+                <div class="relative h-56">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1WeggWjnYPMQgkXVKqDwOSYosl8NerztZMkSkA1Eb39_MKqSpK9aGFaVUk-dRCVyiguJHLdy1ua2sirG_Q2FQNm6GnZfPc2THwlbj8tBPqeALjspmOB4163OvW0J52gjAL4y513VChmoVFZMSXf1EK4RMerRz5QUq1Nyi_GAPy_ONDAcUWDJI8r9F-hQ0_pGS-HlTLBUFE6_FKrSHkk7iG6WavOhoSlvPkI7kHcB5N92g8qQLwvYBeBgQ" alt="Casa en Barrio Cerrado">
+                    <span class="absolute top-4 left-4 bg-surface-dark/90 text-white text-[11px] font-bold px-3 py-1 rounded-full">Nordelta, Tigre</span>
+                </div>
+                <div class="p-6 flex flex-col flex-grow">
+                    <div class="text-xs font-bold text-primary mb-1 uppercase">Vivienda Unifamiliar</div>
+                    <h4 class="font-extrabold text-lg text-on-surface mb-3">Sistema Híbrido 8 kWp + Litio</h4>
+                    <div class="grid grid-cols-2 gap-2 text-xs bg-surface-container-low p-3 rounded-xl mb-4">
+                        <div><span class="text-gray-500 block">Baterías:</span> <strong>10 kWh LiFePO4</strong></div>
+                        <div><span class="text-gray-500 block">Ahorro Red:</span> <strong class="text-emerald-600">88% Mensual</strong></div>
+                        <div><span class="text-gray-500 block">Paneles:</span> <strong>16 de 550W</strong></div>
+                        <div><span class="text-gray-500 block">Autonomía:</span> <strong>24hs continuas</strong></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodología Section -->
+    <section class="py-24 bg-surface-container-low overflow-hidden" id="metodologia">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div class="reveal-up active">
+                <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Metodología de Precisión</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold mb-8 text-on-surface">Proceso de Ingeniería en 4 Pasos</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="flex flex-col gap-2 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                        <div class="text-primary font-black text-xl flex items-center gap-2">
+                            <span>01.</span> Diagnóstico
+                        </div>
+                        <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                            Análisis de curvas de consumo de tu factura eléctrica y estudio de sombras para calcular el dimensionamiento exacto.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                        <div class="text-primary font-black text-xl flex items-center gap-2">
+                            <span>02.</span> Proyecto Técnico
+                        </div>
+                        <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                            Diseño de planos unifilares, cálculo de protecciones térmicas/sobretensión y selección de equipos homologados.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                        <div class="text-primary font-black text-xl flex items-center gap-2">
+                            <span>03.</span> Instalación en 48hs
+                        </div>
+                        <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                            Montaje certificado bajo normas AEA 90364-7-712 e IRAM, puesta en marcha y homologación de medidor bidireccional.
+                        </p>
+                    </div>
+                    <div class="flex flex-col gap-2 bg-white p-5 rounded-2xl border border-gray-100 shadow-sm">
+                        <div class="text-primary font-black text-xl flex items-center gap-2">
+                            <span>04.</span> Telemetría 24/7
+                        </div>
+                        <p class="text-xs md:text-sm text-gray-600 leading-relaxed">
+                            Seguimiento de producción y consumo en tiempo real desde app móvil, con soporte técnico y garantía asegurada.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="relative h-[480px] rounded-3xl overflow-hidden shadow-level-2 reveal-up active" style="transition-delay: 200ms;">
+                <img alt="Instalación de ingeniería" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDI4QhfhS1XUmBEEC3xMqksaqAlCB5FrVBz_w7xDI-p_TwjE08KJDk_F51L6d8CBV8S5okp9vi7GMe2--u3H1-u5fqO1sl4Wy-eBwkRFNNp7mHH4PvJGZ8ik9HbfmpVDhVxJ-H2Wa0oPhB7GMyFxQoYE5WXMey-wqQmnlxeuNiVbTMZktrA6b4lXGDKxT2tsWgWYHRVvNqzb1aFRVfcPdQ0I02Bd3ZQBAwjw17FY48q2p4jgNJyN9s9">
+                <div class="absolute inset-0 bg-gradient-to-t from-surface-dark/85 via-transparent to-transparent flex items-end p-8">
+                    <div class="text-white">
+                        <span class="text-primary font-bold text-xs uppercase tracking-widest">Garantía de Calidad</span>
+                        <h4 class="text-xl font-bold">Instalaciones conformes a normas de seguridad eléctrica AEA e IRAM</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="py-24 px-6 max-w-7xl mx-auto bg-surface">
+        <div class="text-center mb-16 reveal-up active">
+            <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Opiniones Verificadas</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface mb-3">Lo que dicen nuestros clientes</h2>
+            <div class="flex items-center justify-center gap-1 text-amber-500 font-bold text-sm">
+                <span>★★★★★</span> <span class="text-gray-600 text-xs ml-1">4.9 / 5 en satisfacción general</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-surface-container-low p-8 rounded-3xl border border-gray-200 flex flex-col justify-between reveal-up active">
+                <div>
+                    <div class="text-amber-500 text-base mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-xs md:text-sm leading-relaxed mb-6 italic">
+                        "Instalamos 24 paneles en nuestra planta industrial. El ahorro en la factura de Edenor fue inmediato, bajamos más del 80% del gasto y el trámite de inyección a la red fue super rápido."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                    <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-sm">MR</div>
+                    <div>
+                        <strong class="text-xs font-bold text-on-surface block">Martín Rodríguez</strong>
+                        <span class="text-[11px] text-gray-500">Gerente de Planta • San Martín</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-surface-container-low p-8 rounded-3xl border border-gray-200 flex flex-col justify-between reveal-up active" style="transition-delay: 100ms;">
+                <div>
+                    <div class="text-amber-500 text-base mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-xs md:text-sm leading-relaxed mb-6 italic">
+                        "En el campo teníamos problemas constantes con los cortes de luz y el costo del gasoil. Pusimos un sistema híbrido con baterías de litio y ahora tenemos energía limpia las 24 horas."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                    <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-sm">EB</div>
+                    <div>
+                        <strong class="text-xs font-bold text-on-surface block">Esteban Bossio</strong>
+                        <span class="text-[11px] text-gray-500">Productor Agropecuario • Córdoba</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-surface-container-low p-8 rounded-3xl border border-gray-200 flex flex-col justify-between reveal-up active" style="transition-delay: 200ms;">
+                <div>
+                    <div class="text-amber-500 text-base mb-3">★★★★★</div>
+                    <p class="text-gray-700 text-xs md:text-sm leading-relaxed mb-6 italic">
+                        "La instalación en mi casa llevó solo 2 días y quedó sumamente prolija. La app de monitoreo te muestra en tiempo real cuántos watts estás generando en el techo. Excelente servicio."
+                    </p>
+                </div>
+                <div class="flex items-center gap-3 pt-4 border-t border-gray-200">
+                    <div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-sm">LC</div>
+                    <div>
+                        <strong class="text-xs font-bold text-on-surface block">Lucía Carranza</strong>
+                        <span class="text-[11px] text-gray-500">Residencial • Nordelta</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-24 px-6 max-w-4xl mx-auto bg-surface" id="faq">
+        <div class="text-center mb-14 reveal-up active">
+            <span class="text-primary font-bold text-xs md:text-sm tracking-widest uppercase mb-2 block">Resolvé tus Dudas</span>
+            <h2 class="text-3xl md:text-4xl font-extrabold text-on-surface">Preguntas Frecuentes</h2>
+        </div>
+
+        <div class="space-y-4 reveal-up active">
+            <div class="faq-item bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                <button class="faq-trigger w-full px-6 py-5 text-left font-bold text-on-surface flex justify-between items-center text-sm md:text-base hover:text-primary transition-colors">
+                    <span>¿Cómo funciona la Ley 27.424 de Generación Distribuida?</span>
+                    <span class="material-symbols-outlined faq-icon transition-transform duration-300 text-gray-400">expand_more</span>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                    La Ley 27.424 permite que cualquier hogar, comercio o industria genere su propia electricidad con paneles solares. Cuando tu sistema produce más energía de la que consumís en ese momento, el sobrante se inyecta automáticamente a la red pública a través de un medidor bidireccional, generando un saldo a favor en dinero en tu factura de luz.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                <button class="faq-trigger w-full px-6 py-5 text-left font-bold text-on-surface flex justify-between items-center text-sm md:text-base hover:text-primary transition-colors">
+                    <span>¿Qué sucede si hay un corte de luz en la red de la calle?</span>
+                    <span class="material-symbols-outlined faq-icon transition-transform duration-300 text-gray-400">expand_more</span>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                    En un sistema <strong>On-Grid tradicional</strong>, por normativa de seguridad eléctrica para proteger a los operarios (protección anti-isla), el sistema se detiene. En cambio, si instalás un <strong>Sistema Híbrido con Baterías de Litio</strong>, el inversor conmuta en milisegundos y mantiene tu casa o negocio con luz sin que notes el corte.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                <button class="faq-trigger w-full px-6 py-5 text-left font-bold text-on-surface flex justify-between items-center text-sm md:text-base hover:text-primary transition-colors">
+                    <span>¿Cuánto duran los paneles solares y qué mantenimiento requieren?</span>
+                    <span class="material-symbols-outlined faq-icon transition-transform duration-300 text-gray-400">expand_more</span>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                    Los paneles solares fotovoltaicos Tier-1 poseen una vida útil de más de 25 a 30 años con garantía de potencia de fábrica. Al no tener piezas móviles ni partes mecánicas, el mantenimiento es mínimo: únicamente una limpieza periódica de polvo con agua corriente y una revisión anual de ajuste de bornes.
+                </div>
+            </div>
+
+            <div class="faq-item bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm">
+                <button class="faq-trigger w-full px-6 py-5 text-left font-bold text-on-surface flex justify-between items-center text-sm md:text-base hover:text-primary transition-colors">
+                    <span>¿En cuánto tiempo se amortiza la inversión solar?</span>
+                    <span class="material-symbols-outlined faq-icon transition-transform duration-300 text-gray-400">expand_more</span>
+                </button>
+                <div class="faq-content hidden px-6 pb-5 text-xs md:text-sm text-gray-600 leading-relaxed border-t border-gray-100 pt-3">
+                    Con las tarifas eléctricas actuales en Argentina, el retorno de inversión (Payback) se ubica típicamente entre los <strong>3 y 5 años</strong>. Dado que los paneles funcionan por más de 25 años, obtenés más de dos décadas de electricidad prácticamente gratuita.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Quotation / Contact Form Section -->
+    <section class="py-24 bg-surface-container-low" id="contacto">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-white rounded-3xl p-8 md:p-12 shadow-level-2 border border-gray-200">
+                <div class="text-center mb-8">
+                    <span class="text-primary font-bold text-xs uppercase tracking-widest mb-1 block">Estudio Técnico Gratuito</span>
+                    <h2 class="text-3xl font-extrabold text-on-surface">Solicitá tu Cotización Personalizada</h2>
+                    <p class="text-xs md:text-sm text-gray-600 mt-2">Completá tus datos y un ingeniero especialista analizará tu consumo para enviarte una propuesta técnico-económica sin cargo.</p>
+                </div>
+
+                <form id="directQuoteForm" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-gray-700">Nombre completo</label>
+                        <input type="text" id="formName" required placeholder="Ej: Juan Pérez" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none">
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-gray-700">Teléfono / WhatsApp</label>
+                        <input type="tel" id="formPhone" required placeholder="Ej: +54 9 11 1234-5678" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none">
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-gray-700">Correo electrónico</label>
+                        <input type="email" id="formEmail" required placeholder="tu@email.com" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none">
+                    </div>
+                    <div class="flex flex-col gap-1.5">
+                        <label class="text-xs font-bold text-gray-700">Localidad y Provincia</label>
+                        <input type="text" id="formLocation" required placeholder="Ej: Pilar, Buenos Aires" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none">
+                    </div>
+                    <div class="flex flex-col gap-1.5 md:col-span-2">
+                        <label class="text-xs font-bold text-gray-700">Sector de Interés</label>
+                        <select id="formSector" class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none font-medium">
+                            <option value="Residencial">Residencial / Casa Particular</option>
+                            <option value="Industria">Industria / Empresa / Galpón Comercial</option>
+                            <option value="Agro">Agro / Campo / Bombeo Solar</option>
+                        </select>
+                    </div>
+                    <div class="flex flex-col gap-1.5 md:col-span-2">
+                        <label class="text-xs font-bold text-gray-700">Comentarios o Factura Promedio</label>
+                        <textarea id="formMessage" rows="3" placeholder="Contanos tu consumo mensual aproximado en pesos o kWh, o si necesitás respaldo por cortes frecuentes..." class="w-full px-4 py-3 rounded-xl border border-gray-300 focus:border-primary focus:ring-1 focus:ring-primary text-xs md:text-sm outline-none"></textarea>
+                    </div>
+                    <div class="md:col-span-2 mt-2">
+                        <button type="submit" class="w-full py-4 rounded-xl bg-primary text-white font-extrabold text-sm hover:bg-primary-hover hover:shadow-orange-glow transition-all duration-300 flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-[20px]">send</span>
+                            Enviar Solicitud y Recibir Asesoramiento
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-surface-dark py-16 px-8 border-t border-white/10 text-white">
+        <div class="max-w-7xl mx-auto w-full grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="flex flex-col gap-4">
+                <span class="text-xl font-extrabold text-primary-fixed flex items-center gap-2">
+                    <span class="material-symbols-outlined text-primary">solar_power</span> 
+                    ENERGÍA SOLAR
+                </span>
+                <p class="text-xs md:text-sm text-gray-400 mt-2 leading-relaxed">
+                    Ingeniería e instalación de sistemas fotovoltaicos en Argentina. Más de 10 años de experiencia técnica brindando independencia y ahorro energético.
+                </p>
+                <a class="mt-4 bg-primary text-white font-bold py-2.5 px-5 rounded-full w-fit hover:bg-primary-hover transition-all flex items-center gap-2 text-xs" href="https://wa.me/5491100000000?text=Hola,%20quiero%20hacer%20una%20consulta%20técnica." target="_blank">
+                    <span class="material-symbols-outlined text-[18px]">chat</span> Hablar por WhatsApp
+                </a>
+            </div>
+            
+            <div>
+                <h4 class="text-primary-fixed font-bold mb-4 uppercase text-xs tracking-wider">Soluciones</h4>
+                <ul class="flex flex-col gap-2.5 text-xs md:text-sm text-gray-400">
+                    <li><a class="hover:text-primary transition-all" href="#casas">Paneles solares para casas</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#industria">Energía solar para industrias</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#agro">Energía solar para el agro</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#agro">Bombeo solar y riego</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-primary-fixed font-bold mb-4 uppercase text-xs tracking-wider">Herramientas</h4>
+                <ul class="flex flex-col gap-2.5 text-xs md:text-sm text-gray-400">
+                    <li><a class="hover:text-primary transition-all" href="#calculadora">Calculadora de energía solar</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#contacto">Cotizar instalación solar</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#sistemas">Comparador de sistemas</a></li>
+                    <li><a class="hover:text-primary transition-all" href="#metodologia">Normas y certificaciones</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-primary-fixed font-bold mb-4 uppercase text-xs tracking-wider">Cobertura Nacional</h4>
+                <ul class="flex flex-col gap-2.5 text-xs md:text-sm text-gray-400">
+                    <li>Buenos Aires y CABA</li>
+                    <li>Córdoba y Santa Fe</li>
+                    <li>Cuyo y Región Centro</li>
+                    <li>NOA, NEA y Patagonia</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto w-full mt-16 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-gray-500">
+            <p>© 2026 Soluciones Fotovoltaicas. Ingeniería en Energía Renovable.</p>
+            <div class="flex gap-6">
+                <a class="hover:text-primary transition-colors" href="#soluciones">Soluciones</a>
+                <a class="hover:text-primary transition-colors" href="#contacto">Contacto</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Calculator Result Modal -->
+    <div id="calculatorModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm items-center justify-center p-4">
+        <div class="bg-[#181818] border border-white/20 rounded-3xl max-w-xl w-full p-6 md:p-8 text-white shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button id="closeCalcModal" class="absolute top-5 right-5 text-gray-400 hover:text-white p-2" aria-label="Cerrar modal">
+                <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+
+            <div class="flex items-center gap-2 text-primary font-bold text-xs uppercase tracking-widest mb-2">
+                <span class="material-symbols-outlined text-lg">verified</span>
+                Diagnóstico de Potencial Solar
+            </div>
+
+            <h3 class="text-2xl font-black mb-1">Tu Dimensionamiento Estimado</h3>
+            <p class="text-xs text-gray-400 mb-6">Cálculo preliminar basado en radiación solar provincial y tarifas vigentes.</p>
+
+            <div id="calcModalBody" class="space-y-4">
+                <!-- Injected via JavaScript -->
+            </div>
+
+            <div class="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row gap-3">
+                <a id="btnModalWhatsApp" href="#" target="_blank" class="flex-1 py-3 px-4 rounded-xl bg-primary text-white font-bold text-center hover:bg-primary-hover transition-all flex items-center justify-center gap-2 text-xs md:text-sm shadow-md">
+                    <span class="material-symbols-outlined text-[18px]">chat</span>
+                    Recibir Propuesta por WhatsApp
+                </a>
+                <button id="btnModalCloseSecondary" class="py-3 px-5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-bold transition-all text-xs md:text-sm">
+                    Cerrar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a href="https://wa.me/5491100000000?text=Hola,%20deseo%20hacer%20una%20consulta%20técnica%20sobre%20paneles%20solares." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-40 bg-whatsapp-green text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center group" aria-label="Contactar por WhatsApp">
+        <span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">chat</span>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out font-bold text-xs pl-0 group-hover:pl-2">
+            ¡Hablemos por WhatsApp!
+        </span>
+    </a>
+
+    <!-- Embedded Scripts (Calculator + UI Logic) -->
+    <script>
+        const ARG_SOLAR_DATA = {
+            provinces: {
+                ba: { name: 'Buenos Aires', hsp: 4.2, defaultDist: 'edenor' },
+                caba: { name: 'Ciudad Autónoma de Buenos Aires', hsp: 4.2, defaultDist: 'edenor' },
+                cba: { name: 'Córdoba', hsp: 4.8, defaultDist: 'epec' },
+                sf: { name: 'Santa Fe', hsp: 4.6, defaultDist: 'epe' },
+                mza: { name: 'Mendoza (Cuyo)', hsp: 5.3, defaultDist: 'edemsa' },
+                er: { name: 'Entre Ríos', hsp: 4.5, defaultDist: 'otra' },
+                nqn: { name: 'Neuquén / Río Negro', hsp: 4.4, defaultDist: 'otra' },
+                salta: { name: 'Noroeste (Salta / Jujuy)', hsp: 5.6, defaultDist: 'otra' },
+                otra: { name: 'Resto de Argentina', hsp: 4.5, defaultDist: 'otra' }
+            },
+            distributors: {
+                edenor: { name: 'Edenor', kwhRate: 145 },
+                edesur: { name: 'Edesur', kwhRate: 145 },
+                edelap: { name: 'Edelap / Coop. PBA', kwhRate: 165 },
+                epec: { name: 'EPEC (Córdoba)', kwhRate: 175 },
+                epe: { name: 'EPE (Santa Fe)', kwhRate: 170 },
+                edemsa: { name: 'Edemsa (Mendoza)', kwhRate: 155 },
+                otra: { name: 'Cooperativa / Distribuidora Provincial', kwhRate: 160 }
+            },
+            panelPowerWatts: 550,
+            usdExchangeRate: 1250,
+            costPerWattUsd: {
+                ongrid: 1.10,
+                hibrido: 1.65,
+                offgrid: 1.85
+            },
+            co2KgPerKwh: 0.45,
+            treesFactor: 42
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            initSolarCalculator();
+            initScrollReveal();
+            initHeaderScroll();
+            initMobileMenu();
+            initSystemTabs();
+            initProjectFilters();
+            initFaqAccordion();
+            initModalControls();
+            initQuoteButtons();
+            initDirectQuoteForm();
+        });
+
+        function initSolarCalculator() {
+            const slider = document.getElementById('calcBillSlider');
+            const displayValue = document.getElementById('billDisplayValue');
+            const provinceSelect = document.getElementById('calcProvince');
+            const distributorSelect = document.getElementById('calcDistributor');
+            const calcTypeSelect = document.getElementById('calcType');
+            const btnCalculate = document.getElementById('btnCalculate');
+
+            if (!slider || !btnCalculate) return;
+
+            slider.addEventListener('input', (e) => {
+                const val = parseInt(e.target.value, 10);
+                displayValue.textContent = formatCurrencyARS(val);
+            });
+
+            if (calcTypeSelect) {
+                calcTypeSelect.addEventListener('change', (e) => {
+                    const type = e.target.value;
+                    if (type === 'residencial') {
+                        slider.min = 30000;
+                        slider.max = 800000;
+                        slider.step = 10000;
+                        slider.value = 150000;
+                    } else if (type === 'empresa') {
+                        slider.min = 150000;
+                        slider.max = 5000000;
+                        slider.step = 50000;
+                        slider.value = 650000;
+                    } else if (type === 'campo') {
+                        slider.min = 200000;
+                        slider.max = 8000000;
+                        slider.step = 100000;
+                        slider.value = 900000;
+                    }
+                    displayValue.textContent = formatCurrencyARS(parseInt(slider.value, 10));
+                });
+            }
+
+            if (provinceSelect && distributorSelect) {
+                provinceSelect.addEventListener('change', (e) => {
+                    const provKey = e.target.value;
+                    const provInfo = ARG_SOLAR_DATA.provinces[provKey];
+                    if (provInfo && provInfo.defaultDist) {
+                        distributorSelect.value = provInfo.defaultDist;
+                    }
+                });
+            }
+
+            btnCalculate.addEventListener('click', () => {
+                const calculation = runCalculations();
+                showCalculatorModal(calculation);
+            });
+        }
+
+        function runCalculations() {
+            const slider = document.getElementById('calcBillSlider');
+            const provinceSelect = document.getElementById('calcProvince');
+            const distributorSelect = document.getElementById('calcDistributor');
+            const calcTypeSelect = document.getElementById('calcType');
+            const selectedMode = document.querySelector('input[name="systemMode"]:checked')?.value || 'ongrid';
+
+            const monthlyBillARS = parseInt(slider.value, 10);
+            const provKey = provinceSelect.value;
+            const distKey = distributorSelect.value;
+            const installType = calcTypeSelect.value;
+
+            const province = ARG_SOLAR_DATA.provinces[provKey] || ARG_SOLAR_DATA.provinces.ba;
+            const distributor = ARG_SOLAR_DATA.distributors[distKey] || ARG_SOLAR_DATA.distributors.edenor;
+            const hsp = province.hsp;
+            const kwhRate = distributor.kwhRate;
+
+            const monthlyKwh = monthlyBillARS / kwhRate;
+            const dailyKwh = monthlyKwh / 30;
+            const requiredKwp = (dailyKwh / hsp) * 1.22;
+            const requiredWatts = requiredKwp * 1000;
+
+            const panelCount = Math.max(4, Math.ceil(requiredWatts / ARG_SOLAR_DATA.panelPowerWatts));
+            const installedKwp = (panelCount * ARG_SOLAR_DATA.panelPowerWatts) / 1000;
+
+            const monthlyGeneratedKwh = installedKwp * hsp * 30 * 0.82;
+            const annualGeneratedKwh = monthlyGeneratedKwh * 12;
+
+            const monthlySavingsARS = Math.min(monthlyBillARS * 0.88, monthlyGeneratedKwh * kwhRate);
+            const annualSavingsARS = monthlySavingsARS * 12;
+
+            const costFactor = ARG_SOLAR_DATA.costPerWattUsd[selectedMode] || 1.10;
+            const estimatedCostUsd = Math.round(installedKwp * 1000 * costFactor);
+            const estimatedCostARS = estimatedCostUsd * ARG_SOLAR_DATA.usdExchangeRate;
+
+            const paybackYears = (estimatedCostARS / annualSavingsARS).toFixed(1);
+
+            let inverterKw = 3;
+            if (installedKwp > 3.5 && installedKwp <= 6) inverterKw = 5;
+            else if (installedKwp > 6 && installedKwp <= 10) inverterKw = 8;
+            else if (installedKwp > 10 && installedKwp <= 18) inverterKw = 15;
+            else if (installedKwp > 18) inverterKw = Math.ceil(installedKwp / 5) * 5;
+
+            const tonsCo2Year = ((annualGeneratedKwh * ARG_SOLAR_DATA.co2KgPerKwh) / 1000).toFixed(1);
+            const treesEquivalent = Math.round(tonsCo2Year * ARG_SOLAR_DATA.treesFactor);
+
+            return {
+                installType,
+                selectedMode,
+                provinceName: province.name,
+                distributorName: distributor.name,
+                monthlyBillARS,
+                monthlySavingsARS: Math.round(monthlySavingsARS),
+                annualSavingsARS: Math.round(annualSavingsARS),
+                installedKwp: installedKwp.toFixed(2),
+                panelCount,
+                inverterKw,
+                estimatedCostUsd,
+                estimatedCostARS,
+                paybackYears,
+                tonsCo2Year,
+                treesEquivalent
+            };
+        }
+
+        function showCalculatorModal(calc) {
+            const modal = document.getElementById('calculatorModal');
+            const modalBody = document.getElementById('calcModalBody');
+            const btnModalWhatsApp = document.getElementById('btnModalWhatsApp');
+
+            if (!modal || !modalBody) return;
+
+            const modeLabels = {
+                ongrid: 'On-Grid (Conectado a Red - Ley 27.424)',
+                hibrido: 'Híbrido (Ahorro + Baterías anti-cortes)',
+                offgrid: 'Off-Grid (100% Autónomo)'
+            };
+
+            modalBody.innerHTML = `
+                <div class="bg-primary/15 border border-primary/30 rounded-2xl p-4">
+                    <div class="flex justify-between items-center mb-2">
+                        <span class="text-xs uppercase font-bold text-primary">Ahorro Estimado</span>
+                        <span class="text-xs bg-primary text-white font-bold px-2.5 py-0.5 rounded-full">Hasta 85%-90%</span>
+                    </div>
+                    <div class="text-3xl font-black text-white mb-1">
+                        ${formatCurrencyARS(calc.monthlySavingsARS)} <span class="text-sm font-normal text-gray-300">/ mes</span>
+                    </div>
+                    <p class="text-xs text-gray-300">
+                        Ahorro anual proyectado: <strong class="text-white">${formatCurrencyARS(calc.annualSavingsARS)}</strong>
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-3 text-xs">
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                        <span class="text-gray-400 block mb-1">Potencia Solar</span>
+                        <strong class="text-white text-base">${calc.installedKwp} kWp</strong>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                        <span class="text-gray-400 block mb-1">Paneles Solares</span>
+                        <strong class="text-white text-base">${calc.panelCount} de 550W</strong>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                        <span class="text-gray-400 block mb-1">Inversor Sugerido</span>
+                        <strong class="text-white text-base">${calc.inverterKw} kW Smart</strong>
+                    </div>
+                    <div class="bg-white/5 border border-white/10 rounded-xl p-3">
+                        <span class="text-gray-400 block mb-1">Retorno de Inversión</span>
+                        <strong class="text-primary text-base">${calc.paybackYears} años</strong>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 border border-white/10 rounded-xl p-3 text-xs space-y-1.5">
+                    <div class="flex justify-between text-gray-300">
+                        <span>Modalidad:</span>
+                        <strong class="text-white">${modeLabels[calc.selectedMode]}</strong>
+                    </div>
+                    <div class="flex justify-between text-gray-300">
+                        <span>Ubicación:</span>
+                        <strong class="text-white">${calc.provinceName}</strong>
+                    </div>
+                    <div class="flex justify-between text-gray-300">
+                        <span>Distribuidora:</span>
+                        <strong class="text-white">${calc.distributorName}</strong>
+                    </div>
+                    <div class="flex justify-between text-gray-300">
+                        <span>Impacto Ecológico:</span>
+                        <strong class="text-emerald-400">${calc.tonsCo2Year} ton CO2/año (~${calc.treesEquivalent} árboles)</strong>
+                    </div>
+                </div>
+            `;
+
+            if (btnModalWhatsApp) {
+                const msgText = encodeURIComponent(
+                    `¡Hola! Calculé mi instalación solar en su web:\n` +
+                    `- Modalidad: ${modeLabels[calc.selectedMode]}\n` +
+                    `- Provincia: ${calc.provinceName}\n` +
+                    `- Factura actual: ${formatCurrencyARS(calc.monthlyBillARS)}/mes\n` +
+                    `- Sistema sugerido: ${calc.installedKwp} kWp (${calc.panelCount} paneles)\n` +
+                    `- Ahorro mensual: ${formatCurrencyARS(calc.monthlySavingsARS)}\n\n` +
+                    `Me gustaría recibir una cotización formal y asesoramiento técnico.`
+                );
+                btnModalWhatsApp.href = `https://wa.me/5491100000000?text=${msgText}`;
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function formatCurrencyARS(num) {
+            return '$' + Math.round(num).toLocaleString('es-AR') + ' ARS';
+        }
+
+        function initScrollReveal() {
+            const reveals = document.querySelectorAll('.reveal-up');
+            function checkVisibility() {
+                const windowHeight = window.innerHeight;
+                const elementVisible = 60;
+                reveals.forEach((element) => {
+                    const elementTop = element.getBoundingClientRect().top;
+                    if (elementTop < windowHeight - elementVisible) {
+                        element.classList.add('active');
+                    }
+                });
+            }
+            window.addEventListener('scroll', checkVisibility);
+            checkVisibility();
+        }
+
+        function initHeaderScroll() {
+            const header = document.getElementById('main-header');
+            if (!header) return;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 30) {
+                    header.classList.add('bg-surface-dark/95', 'shadow-lg');
+                    header.classList.remove('bg-surface-dark/90');
+                } else {
+                    header.classList.remove('bg-surface-dark/95', 'shadow-lg');
+                    header.classList.add('bg-surface-dark/90');
+                }
+            });
+        }
+
+        function initMobileMenu() {
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileLinks = document.querySelectorAll('.mobile-nav-link');
+            if (!mobileMenuBtn || !mobileMenu) return;
+
+            mobileMenuBtn.addEventListener('click', () => {
+                const isHidden = mobileMenu.classList.contains('hidden');
+                if (isHidden) {
+                    mobileMenu.classList.remove('hidden');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'close';
+                } else {
+                    mobileMenu.classList.add('hidden');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'menu';
+                }
+            });
+
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                    if (mobileMenuIcon) mobileMenuIcon.textContent = 'menu';
+                });
+            });
+        }
+
+        function initSystemTabs() {
+            const tabButtons = document.querySelectorAll('.system-tab-btn');
+            const tabContents = document.querySelectorAll('.system-tab-content');
+            tabButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const targetTab = btn.getAttribute('data-tab');
+                    tabButtons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    tabContents.forEach(content => {
+                        if (content.id === `tab-${targetTab}`) {
+                            content.classList.remove('hidden');
+                        } else {
+                            content.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        }
+
+        function initProjectFilters() {
+            const filterButtons = document.querySelectorAll('.project-filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-white');
+                        b.classList.add('bg-surface-container', 'text-gray-600');
+                    });
+                    btn.classList.remove('bg-surface-container', 'text-gray-600');
+                    btn.classList.add('bg-primary', 'text-white');
+                    projectCards.forEach(card => {
+                        const category = card.getAttribute('data-category');
+                        if (filter === 'all' || category === filter) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+        }
+
+        function initFaqAccordion() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            faqItems.forEach(item => {
+                const trigger = item.querySelector('.faq-trigger');
+                const content = item.querySelector('.faq-content');
+                const icon = item.querySelector('.faq-icon');
+                if (trigger && content) {
+                    trigger.addEventListener('click', () => {
+                        const isOpen = !content.classList.contains('hidden');
+                        faqItems.forEach(otherItem => {
+                            const otherContent = otherItem.querySelector('.faq-content');
+                            const otherIcon = otherItem.querySelector('.faq-icon');
+                            if (otherContent && otherContent !== content) {
+                                otherContent.classList.add('hidden');
+                                if (otherIcon) otherIcon.style.transform = 'rotate(0deg)';
+                            }
+                        });
+                        if (isOpen) {
+                            content.classList.add('hidden');
+                            if (icon) icon.style.transform = 'rotate(0deg)';
+                        } else {
+                            content.classList.remove('hidden');
+                            if (icon) icon.style.transform = 'rotate(180deg)';
+                        }
+                    });
+                }
+            });
+        }
+
+        function initModalControls() {
+            const modal = document.getElementById('calculatorModal');
+            const closeBtn = document.getElementById('closeCalcModal');
+            const closeSecondaryBtn = document.getElementById('btnModalCloseSecondary');
+            function closeModal() {
+                if (modal) {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    document.body.classList.remove('overflow-hidden');
+                }
+            }
+            if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            if (closeSecondaryBtn) closeSecondaryBtn.addEventListener('click', closeModal);
+            if (modal) {
+                modal.addEventListener('click', (e) => {
+                    if (e.target === modal) closeModal();
+                });
+            }
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') closeModal();
+            });
+        }
+
+        function initQuoteButtons() {
+            const quoteButtons = document.querySelectorAll('.open-quote-btn');
+            const sectorSelect = document.getElementById('formSector');
+            const contactSection = document.getElementById('contacto');
+            quoteButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.getAttribute('data-category');
+                    if (sectorSelect && category) {
+                        sectorSelect.value = category;
+                    }
+                    if (contactSection) {
+                        contactSection.scrollIntoView({ behavior: 'smooth' });
                     }
                 });
             });
         }
+
         function initDirectQuoteForm() {
             const form = document.getElementById('directQuoteForm');
             if (!form) return;
@@ -13,6 +1477,7 @@
                 const location = document.getElementById('formLocation')?.value || '';
                 const sector = document.getElementById('formSector')?.value || 'Residencial';
                 const message = document.getElementById('formMessage')?.value || '';
+
                 const whatsAppText = encodeURIComponent(
                     `¡Hola! Quiero solicitar un estudio técnico:\n` +
                     `- Nombre: ${name}\n` +
@@ -22,6 +1487,7 @@
                     `- Sector: ${sector}\n` +
                     `- Consulta: ${message}`
                 );
+
                 alert(`¡Gracias ${name}! Tu solicitud ha sido registrada con éxito. Redirigiendo a WhatsApp con el asesor técnico...`);
                 window.open(`https://wa.me/5491100000000?text=${whatsAppText}`, '_blank');
                 form.reset();
